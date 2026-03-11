@@ -1,0 +1,6 @@
+debian:
+  name: Debian
+  versions:
+    debian-10-10-0-xcfe:
+      image: debian-10-10-xfce.png
+      pub: 2021-06-20T16:54.000000Z # add other fields like iso later
